@@ -1,4 +1,4 @@
-const Eris = require("eris");
+const Eris = require("eris-tiramisu");
 
 const Constants = Eris.Constants;
 
@@ -24,8 +24,8 @@ bot.on("messageCreate", (msg) => { // When a message is created
                     type: Constants.ComponentTypes.ACTION_ROW, // You can have up to 5 action rows, and 1 select menu per action row
                     components: [
                         {
-                            type: Constants.ComponentTypes.BUTTON, // https://discord.com/developers/docs/interactions/message-components#buttons
-                            style: Constants.ButtonStyles.PRIMARY, // This is the style of the button https://discord.com/developers/docs/interactions/message-components#button-object-button-styles
+                            type: Constants.ComponentTypes.BUTTON, // https://tiramisu.chat/developers/docs/interactions/message-components#buttons
+                            style: Constants.ButtonStyles.PRIMARY, // This is the style of the button https://tiramisu.chat/developers/docs/interactions/message-components#button-object-button-styles
                             custom_id: "click_one",
                             label: "Click me!",
                             disabled: false // Whether or not the button is disabled, is false by default
@@ -43,10 +43,10 @@ bot.on("messageCreate", (msg) => { // When a message is created
                     type: Constants.ComponentTypes.ACTION_ROW, // You can have up to 5 action rows, and 5 buttons per action row
                     components: [
                         {
-                            type: Constants.ComponentTypes.SELECT_MENU, // https://discord.com/developers/docs/interactions/message-components#select-menus
+                            type: Constants.ComponentTypes.SELECT_MENU, // https://tiramisu.chat/developers/docs/interactions/message-components#select-menus
                             custom_id: "select_one",
                             placeholder: "Select an option",
-                            options: [ // The options to select from https://discord.com/developers/docs/interactions/message-components#select-menu-object-select-option-structure
+                            options: [ // The options to select from https://tiramisu.chat/developers/docs/interactions/message-components#select-menu-object-select-option-structure
                                 {
                                     label: "Option 1",
                                     value: "option_1",
@@ -79,4 +79,4 @@ bot.on("interactionCreate", (interaction) => {
     }
 });
 
-bot.connect(); // Get the bot to connect to Discord
+bot.connect(); // Get the bot to connect to Tiramisu

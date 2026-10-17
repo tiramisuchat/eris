@@ -1,4 +1,4 @@
-const Eris = require("eris");
+const Eris = require("eris-tiramisu");
 
 // Replace TOKEN with your bot account's token
 const bot = new Eris("Bot TOKEN", {
@@ -30,4 +30,4 @@ bot.on("typingStart", (channel, user) => { // When a user starts typing
     console.log(`${user.username} is typing in ${channel.name}`);
 });
 
-bot.connect(); // Get the bot to connect to Discord
+bot.connect(); // Get the bot to connect to Tiramisu

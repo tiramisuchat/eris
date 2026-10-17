@@ -1,4 +1,4 @@
-const Eris = require("eris");
+const Eris = require("eris-tiramisu");
 
 const Constants = Eris.Constants;
 
@@ -18,11 +18,11 @@ bot.on("ready", async () => { // When the bot is ready
         bot.createCommand({
             name: "test_chat_input",
             description: "Test command to show how to make commands",
-            options: [ //An array of Chat Input options https://discord.com/developers/docs/interactions/application-commands#application-command-object-application-command-option-structure
+            options: [ //An array of Chat Input options https://tiramisu.chat/developers/docs/interactions/application-commands#application-command-object-application-command-option-structure
                 {
                     "name": "animal", //The name of the option
                     "description": "The type of animal",
-                    "type": Constants.ApplicationCommandOptionTypes.STRING, //This is the type of string, see the types here https://discord.com/developers/docs/interactions/application-commands#application-command-object-application-command-option-type
+                    "type": Constants.ApplicationCommandOptionTypes.STRING, //This is the type of string, see the types here https://tiramisu.chat/developers/docs/interactions/application-commands#application-command-object-application-command-option-type
                     "required": true,
                     "choices": [ //The possible choices for the options
                         {
@@ -98,4 +98,4 @@ bot.on("interactionCreate", (interaction) => {
     }
 });
 
-bot.connect(); // Get the bot to connect to Discord
+bot.connect(); // Get the bot to connect to Tiramisu

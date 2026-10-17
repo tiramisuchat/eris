@@ -1,4 +1,4 @@
-const Eris = require("eris");
+const Eris = require("eris-tiramisu");
 
 // Replace TOKEN with your bot account's token
 const bot = new Eris("Bot TOKEN");
@@ -42,4 +42,4 @@ bot.on("messageCreate", (msg) => { // When a message is created
     }
 });
 
-bot.connect(); // Get the bot to connect to Discord
+bot.connect(); // Get the bot to connect to Tiramisu
