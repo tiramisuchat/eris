@@ -1,4 +1,4 @@
-const Eris = require("eris-tiramisu");
+const Eris = require("@tiramisuchat/eris");
 
 // Replace TOKEN with your bot account's token
 const bot = new Eris.CommandClient("Bot TOKEN", {}, {

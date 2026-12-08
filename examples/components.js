@@ -1,4 +1,4 @@
-const Eris = require("eris-tiramisu");
+const Eris = require("@tiramisuchat/eris");
 
 const Constants = Eris.Constants;
 
